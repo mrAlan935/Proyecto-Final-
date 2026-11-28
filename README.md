@@ -201,10 +201,10 @@ $$
 V_1(s) = V_s(s) \left[ \frac{R_3 + R_2 + R_2 R_3 C_2 s}{R_3} \right]
 $$
 
-Sustituyendo $i_L(s) = C_1 s V_1(s) + \frac{V_1(s) - V_s(s)}{R_2}$ y $V_1(s)$ en la ecuación de la malla de entrada $V_e(s) = V_1(s) + (R_1 + Ls) i_L(s)$:
+Sustituyendo $i_L(s) = C_1 s V_1(s) + \frac{V_1(s) - V_s(s)}{R_2}$ y $V_1(s)$ en la ecuación de la malla de entrada $V_e(s) = V_1(s) + (R_1 + Ls)i_L(s)$:
 
 $$
-V_e(s) = V_s(s) \left\{ \frac{R_3 + R_2 + R_2 R_3 C_2 s}{R_3} + (R_1 + Ls) \left[ \frac{C_1 s (R_3 + R_2 + R_2 R_3 C_2 s) + (1 + R_3 C_2 s)}{R_3} \right] \right\}
+V_e(s) = V_s(s) \left\lbrace \frac{R_3 + R_2 + R_2 R_3 C_2 s}{R_3} + (R_1 + Ls) \left[ \frac{C_1 s (R_3 + R_2 + R_2 R_3 C_2 s) + (1 + R_3 C_2 s)}{R_3} \right] \right\rbrace
 $$
 
 Agrupando términos por potencias de $s$, se obtiene la **función de transferencia de tercer orden** (debido a los tres elementos independientes de almacenamiento de energía: $L$, $C_1$ y $C_2$):
