@@ -76,7 +76,7 @@ Formular, simular y controlar un modelo circuital de tercer orden del sistema ne
 ### Objetivos específicos
 
 - Describir la fisiología de la conducción saltatoria en el SNP y los mecanismos fisiopatológicos de la neuropatía periférica (desmielinización segmentaria y degeneración axonal).
-- Establecer y justificar la analogía biofísica entre cada componente del circuito ($V_e(t)$, $R_1$, $L$, $C_1$, $R_2$, $R_3$, $C_2$ y $V_s(t)$) y las estructuras nerviosas periféricas.
+- Establecer y justificar la analogía biofísica entre cada componente del circuito ($V_e(t)$, $R_1$, $L$, $C_1$, $R_2$, $R_3$, $C_2$ y $V_s(t)$ ) y las estructuras nerviosas periféricas.
 - Deducir las ecuaciones integro-diferenciales y la función de transferencia de tercer orden $G(s) = V_s(s)/V_e(s)$ mediante análisis nodal en el dominio de Laplace.
 - Calcular el error en estado estacionario y las raíces características (polos) de la planta en lazo abierto para ambos escenarios mediante Newton-Raphson y división sintética.
 - Implementar y comparar las simulaciones de **Control**, **Caso** y **Tratamiento PID** en MATLAB/Simulink y Python ante un pulso rectangular de $1\,\mathrm{s}$ a $2\,\mathrm{s}$.
