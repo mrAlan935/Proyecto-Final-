@@ -1,0 +1,42 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Proyecto Final: Modelo y control del sistema nervioso y
+  sensorial (Neuropatía Periférica)
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Zaid Alexander
+    family-names: Arredondo Medina
+    email: L23212180@tijuana.tecnm.mx
+    affiliation: TECNM/IT Tijuana
+  - given-names: Armando
+    family-names: Garcia Grijalva
+    email: L23212195@tijuana.tecnm.mx
+    affiliation: TECNM/IT Tijuana
+  - given-names: Alan Yahir
+    family-names: Obregon Maldonado
+    email: L23212221@tijuana.tecnm.mx
+    affiliation: TECNM/IT Tijuana
+repository-code: 'https://github.com/mrAlan935/Proyecto-Final-'
+keywords:
+  - neuropatía periférica
+  - sistema nervioso periférico
+  - modelo de sistemas fisiológicos
+  - teoria de cable
+  - conducción saltatoria
+  - desmielinización
+  - degeneración axonal
+  - controlador PID
+  - función de transferencia
+  - ingenieria biomédica
+  - matlab
+  - simulink
+  - python
+license: BSD-2-Clause
+version: '1.0'
+date-released: '2026-11-27'
