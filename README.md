@@ -1,3 +1,4 @@
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=mrAlan935/Proyecto-Final-)
 # Modelado y Control del Sistema Nervioso y Sensorial en Neuropatía Periférica
 
 Repositorio académico de la asignatura **Modelado de Sistemas Fisiológicos**, correspondiente al programa de **Ingeniería Biomédica** del Tecnológico Nacional de México / Instituto Tecnológico de Tijuana. Esta práctica integra modelado matemático basado en teoría de cable, analogías eléctricas de sistemas fisiológicos, análisis temporal y de estabilidad en lazo abierto, diseño de un controlador PID con realización analógica, simulación computacional en MATLAB/Simulink y reproducción independiente en Python.
