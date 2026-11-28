@@ -16,7 +16,7 @@ El caso de estudio representa la **propagación y atenuación pasiva de una señ
 
 **Programa:** Ingeniería Biomédica
 
-**Estudiante:** Garcia Grijalva Armando · 23212180 · l23212180@tectijuana.edu.mx
+**Estudiantes:** Arredondo Medina Zaid Alexander · 23212180 · l23212180@tectijuana.edu.mx,Garcia Grijalva Armando · 23212195 · 23212195@tectijuana.edu.mx,Obregon Maldonado Alan Yahir · 23212221 · 23212221@tectijuana.edu.mx
 
 **Repositorio de la asignatura:** https://github.com/DrPaulValle/MSF-IBF1020
 
